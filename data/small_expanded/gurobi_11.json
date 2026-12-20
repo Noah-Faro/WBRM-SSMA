@@ -1,0 +1,204 @@
+{
+  "InstanceID": 11,
+  "Algorithm": "Gurobi",
+  "Status": 2,
+  "RuntimeSeconds": 0.06299996376037598,
+  "Objective": 532.7197053406999,
+  "UpperBound": 532.7197053406999,
+  "SolverGap": 0.0,
+  "FillRate": 1.0,
+  "FreqRate": 1.0,
+  "Threads": 2,
+  "Seed": 0,
+  "Placements": [
+    {
+      "Slot": 1,
+      "Ad": 1,
+      "Frequency": 1,
+      "X": 3,
+      "Y": 1,
+      "Width": 2,
+      "Height": 3
+    },
+    {
+      "Slot": 1,
+      "Ad": 3,
+      "Frequency": 3,
+      "X": 0,
+      "Y": 0,
+      "Width": 1,
+      "Height": 2
+    },
+    {
+      "Slot": 1,
+      "Ad": 4,
+      "Frequency": 3,
+      "X": 4,
+      "Y": 0,
+      "Width": 1,
+      "Height": 1
+    },
+    {
+      "Slot": 1,
+      "Ad": 6,
+      "Frequency": 1,
+      "X": 0,
+      "Y": 2,
+      "Width": 3,
+      "Height": 2
+    },
+    {
+      "Slot": 1,
+      "Ad": 8,
+      "Frequency": 3,
+      "X": 2,
+      "Y": 0,
+      "Width": 2,
+      "Height": 1
+    },
+    {
+      "Slot": 1,
+      "Ad": 9,
+      "Frequency": 2,
+      "X": 2,
+      "Y": 1,
+      "Width": 1,
+      "Height": 1
+    },
+    {
+      "Slot": 1,
+      "Ad": 10,
+      "Frequency": 3,
+      "X": 1,
+      "Y": 0,
+      "Width": 1,
+      "Height": 2
+    },
+    {
+      "Slot": 2,
+      "Ad": 2,
+      "Frequency": 2,
+      "X": 3,
+      "Y": 0,
+      "Width": 2,
+      "Height": 3
+    },
+    {
+      "Slot": 2,
+      "Ad": 3,
+      "Frequency": 3,
+      "X": 0,
+      "Y": 2,
+      "Width": 1,
+      "Height": 2
+    },
+    {
+      "Slot": 2,
+      "Ad": 4,
+      "Frequency": 3,
+      "X": 4,
+      "Y": 3,
+      "Width": 1,
+      "Height": 1
+    },
+    {
+      "Slot": 2,
+      "Ad": 5,
+      "Frequency": 1,
+      "X": 2,
+      "Y": 2,
+      "Width": 1,
+      "Height": 1
+    },
+    {
+      "Slot": 2,
+      "Ad": 7,
+      "Frequency": 2,
+      "X": 0,
+      "Y": 0,
+      "Width": 3,
+      "Height": 2
+    },
+    {
+      "Slot": 2,
+      "Ad": 8,
+      "Frequency": 3,
+      "X": 2,
+      "Y": 3,
+      "Width": 2,
+      "Height": 1
+    },
+    {
+      "Slot": 2,
+      "Ad": 10,
+      "Frequency": 3,
+      "X": 1,
+      "Y": 2,
+      "Width": 1,
+      "Height": 2
+    },
+    {
+      "Slot": 3,
+      "Ad": 2,
+      "Frequency": 2,
+      "X": 3,
+      "Y": 1,
+      "Width": 2,
+      "Height": 3
+    },
+    {
+      "Slot": 3,
+      "Ad": 3,
+      "Frequency": 3,
+      "X": 0,
+      "Y": 0,
+      "Width": 1,
+      "Height": 2
+    },
+    {
+      "Slot": 3,
+      "Ad": 4,
+      "Frequency": 3,
+      "X": 4,
+      "Y": 0,
+      "Width": 1,
+      "Height": 1
+    },
+    {
+      "Slot": 3,
+      "Ad": 7,
+      "Frequency": 2,
+      "X": 0,
+      "Y": 2,
+      "Width": 3,
+      "Height": 2
+    },
+    {
+      "Slot": 3,
+      "Ad": 8,
+      "Frequency": 3,
+      "X": 2,
+      "Y": 0,
+      "Width": 2,
+      "Height": 1
+    },
+    {
+      "Slot": 3,
+      "Ad": 9,
+      "Frequency": 2,
+      "X": 2,
+      "Y": 1,
+      "Width": 1,
+      "Height": 1
+    },
+    {
+      "Slot": 3,
+      "Ad": 10,
+      "Frequency": 3,
+      "X": 1,
+      "Y": 0,
+      "Width": 1,
+      "Height": 2
+    }
+  ]
+}
